@@ -2,6 +2,11 @@
 
 A Windows tray app for switching network adapters between DHCP and saved static presets.
 
+<p>
+  <img src="docs/flyout-light.png" width="400" alt="The flyout in light mode: Ethernet on its AV LAN preset, a USB dongle flagged for two stacked addresses, and Wi-Fi on DHCP">
+  <img src="docs/flyout-dark.png" width="400" alt="The same flyout in dark mode">
+</p>
+
 Left-click the tray icon to open a Windows 11-style flyout listing every physical adapter
 with its name, link state, address and gateway, and whether it's on DHCP, one of its
 presets, or something else. Each adapter shows its own choices as buttons. One click clears
@@ -66,6 +71,8 @@ ip-switcher.exe --snapshot-editor out.png [--theme Light|Dark]
   - mask not contiguous (accepts `255.255.255.0`, `24` or `/24`)
   - gateway off the subnet, or equal to the address
   - DNS entries that aren't IPv4
+
+<img src="docs/preset-editor.png" width="365" alt="The preset editor refusing a gateway that isn't on the address's subnet">
 
 The flyout refreshes on Windows' address-change events and each time it opens. The tray
 icon's hover text lists each adapter's mode.
